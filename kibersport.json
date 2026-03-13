@@ -1,0 +1,112 @@
+[
+    {
+        "player_id": 1,
+        "nickname": "s1mple",
+        "real_name": "Oleksandr Kostyliev",
+        "game": "CS2",
+        "team": "Natus Vincere",
+        "country": "Ukraine",
+        "age": 26,
+        "prize_money": 1850000,
+        "role": "AWPer"
+    },
+    {
+        "player_id": 2,
+        "nickname": "ZywOo",
+        "real_name": "Mathieu Herbaut",
+        "game": "CS2",
+        "team": "Team Vitality",
+        "country": "France",
+        "age": 23,
+        "prize_money": 1200000,
+        "role": "AWPer"
+    },
+    {
+        "player_id": 3,
+        "nickname": "NiKo",
+        "real_name": "Nikola Kovač",
+        "game": "CS2",
+        "team": "G2 Esports",
+        "country": "Bosnia and Herzegovina",
+        "age": 27,
+        "prize_money": 1500000,
+        "role": "Rifler"
+    },
+    {
+        "player_id": 4,
+        "nickname": "mONESY",
+        "real_name": "Ilya Osipov",
+        "game": "CS2",
+        "team": "G2 Esports",
+        "country": "Russia",
+        "age": 19,
+        "prize_money": 800000,
+        "role": "AWPer"
+    },
+    {
+        "player_id": 5,
+        "nickname": "device",
+        "real_name": "Nicolai Reedtz",
+        "game": "CS2",
+        "team": "Astralis",
+        "country": "Denmark",
+        "age": 28,
+        "prize_money": 2100000,
+        "role": "AWPer"
+    },
+    {
+        "player_id": 6,
+        "nickname": "Twistzz",
+        "real_name": "Russel Van Dulken",
+        "game": "CS2",
+        "team": "FaZe Clan",
+        "country": "Canada",
+        "age": 24,
+        "prize_money": 1400000,
+        "role": "Rifler"
+    },
+    {
+        "player_id": 7,
+        "nickname": "ropz",
+        "real_name": "Robin Kool",
+        "game": "CS2",
+        "team": "FaZe Clan",
+        "country": "Estonia",
+        "age": 24,
+        "prize_money": 1300000,
+        "role": "Rifler"
+    },
+    {
+        "player_id": 8,
+        "nickname": "broky",
+        "real_name": "Helvijs Saukants",
+        "game": "CS2",
+        "team": "FaZe Clan",
+        "country": "Latvia",
+        "age": 23,
+        "prize_money": 1200000,
+        "role": "AWPer"
+    },
+    {
+        "player_id": 9,
+        "nickname": "electroNic",
+        "real_name": "Denis Sharipov",
+        "game": "CS2",
+        "team": "Virtus.pro",
+        "country": "Russia",
+        "age": 25,
+        "prize_money": 1600000,
+        "role": "Captain"
+    },
+    {
+        "player_id": 10,
+        "nickname": "Ax1Le",
+        "real_name": "Sergey Rykhtorov",
+        "game": "CS2",
+        "team": "Cloud9",
+        "country": "Russia",
+        "age": 22,
+        "prize_money": 900000,
+        "role": "Rifler"
+    }
+]
